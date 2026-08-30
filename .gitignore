@@ -40,3 +40,17 @@ frontend/src/*.before-*
 frontend/src/*.broken-*
 frontend/src/*.dashboard-v*
 frontend/src/index.cssg
+
+# Local development backups
+frontend/src/*.backup
+frontend/src/*.backup-*
+frontend/src/*.before-*
+frontend/src/*.broken-*
+frontend/src/*.dashboard-v*
+
+# Local development backups
+frontend/src/*.backup
+frontend/src/*.backup-*
+frontend/src/*.before-*
+frontend/src/*.broken-*
+frontend/src/*.dashboard-v*
