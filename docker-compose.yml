@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: sunfuel-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: sunfuel
+      POSTGRES_USER: sunfuel
+      POSTGRES_PASSWORD: sunfuel_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - sunfuel_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  sunfuel_postgres_data:

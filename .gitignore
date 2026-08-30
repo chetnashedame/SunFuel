@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build
+frontend/dist/
+
+# Java / Maven
+backend/target/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Archives / generated bundles
+*.zip
+*.tar
+*.gz
+
+# Local development backups
+frontend/src/*.backup
+frontend/src/*.backup-*
+frontend/src/*.before-*
+frontend/src/*.broken-*
+frontend/src/*.dashboard-v*
+frontend/src/index.cssg
